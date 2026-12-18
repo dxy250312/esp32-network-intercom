@@ -1,0 +1,84 @@
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📺ESP32对讲机参数配置</title>
+    <meta name="description" content="">
+    <meta name="keyword" content="">
+    <style>
+            .box1{
+                font-size: 25px;
+                font-weight: 900;
+                color: rgb(254, 0, 0);
+                margin-top: 10px;
+                margin-bottom: 10px;
+                margin-left: 25px;
+            }
+            #ok{
+                text-align: center;
+                height: 50px;
+                width: 140px;
+                font-weight: 600;
+                color: rgb(232, 189, 148);
+                font-size: 20px;
+                background-color:rgb(254, 0, 0);
+                border-width: 5px;
+                border-radius: 20%;
+                border-color: gray;
+            }
+            .ok{
+                margin-top: 30px;
+                margin-left: 110px;
+            }
+            #A{
+                width: 240px;
+                font-size: 20px;
+                color:rgb(246, 10, 10);
+                text-align: center;
+                border-radius: 10px;
+            }
+            #C{
+                width: 240px;
+                font-size: 20px;
+                color:rgb(45, 239, 11);
+                text-align: center;
+                border-radius: 10px;
+            }
+            #D{
+                width: 240px;
+                font-size: 20px;
+                color:rgb(211, 185, 14);
+                text-align: center;
+                border-radius: 10px;
+            }
+    </style>
+</head>
+<body>
+    <div>
+        <div class = "box1" >
+            📺 ESP32对讲机网络配置
+            </div>
+       </div>
+       <br>
+        <form method="post" action="/config">
+            <div>📶WIFI&nbsp用户名:&nbsp
+                <input type="text" name="value1" id="A">
+            </div>
+            <br>
+            <div>🔑WIFI &nbsp&nbsp密码:&nbsp&nbsp
+                <input type="password" name="value2" id="D">
+            </div>
+            <br>
+            <div>🖧MQTT服务器(端口默认1883):
+                <br>
+                <input type="text" name="value3" id="C">
+            </div>
+            <br>
+            <div class="ok">
+                <input type="submit" value="💾 保存配置" id="ok">
+            </div>
+        </form>
+        ⚠️请勿将设备用于非法监听！ 否则后果自行承担！
+</body>
+</html>
